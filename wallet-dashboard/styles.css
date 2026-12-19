@@ -1,0 +1,306 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #10141c;
+  color: #f3f5f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --muted: #9ba5b5;
+  --line: #27303d;
+  --accent: #73a4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0, rgb(48 87 154 / 18%), transparent 48rem),
+    #10141c;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+.shell {
+  width: min(100% - 40px, 760px);
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(255 255 255 / 7%);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #f3f5f8;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 10px;
+  background: #1652f0;
+  color: white;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.network-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: #d7dce5;
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.network-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #79e1ad;
+  box-shadow: 0 0 10px rgb(121 225 173 / 45%);
+}
+
+.hero {
+  padding: 78px 0 72px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(42px, 8vw, 66px);
+  font-weight: 640;
+  letter-spacing: -0.065em;
+  line-height: 1.04;
+}
+
+h1 span {
+  color: #8d99aa;
+}
+
+.intro {
+  max-width: 455px;
+  margin: 20px 0 26px;
+  color: #aab3c1;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 46px;
+  padding: 0 19px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.primary-button {
+  background: #e9efff;
+  color: #131925;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: white;
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.secondary-button {
+  margin-left: 8px;
+  border: 1px solid #364153;
+  background: #1b2330;
+  color: #e9efff;
+}
+
+.secondary-button:hover {
+  background: #263347;
+}
+
+.status {
+  min-height: 20px;
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.accounts-section {
+  padding: 26px 0 50px;
+  border-top: 1px solid var(--line);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 7px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 620;
+  letter-spacing: -0.035em;
+}
+
+.account-count {
+  padding-bottom: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.account-list {
+  display: grid;
+  gap: 10px;
+}
+
+.account-card,
+.empty-state {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgb(25 31 42 / 82%);
+}
+
+.account-card {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 19px;
+}
+
+.account-info {
+  min-width: 0;
+}
+
+.account-label {
+  margin: 0 0 6px;
+  color: #e8ebf1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-address {
+  overflow: hidden;
+  margin: 0;
+  color: #8d99aa;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  text-overflow: ellipsis;
+}
+
+.account-balance {
+  flex: 0 0 auto;
+  color: #f3f5f8;
+  font-size: 14px;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+}
+
+.empty-state {
+  display: grid;
+  min-height: 112px;
+  justify-items: center;
+  align-content: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.empty-icon {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 1px solid #354154;
+  border-radius: 9px;
+  color: #b7c8e7;
+  font-size: 15px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0 26px;
+  border-top: 1px solid rgb(255 255 255 / 7%);
+  color: #778294;
+  font-size: 10px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 520px) {
+  .shell {
+    width: min(100% - 32px, 760px);
+  }
+
+  .topbar {
+    height: 72px;
+  }
+
+  .hero {
+    padding: 60px 0 56px;
+  }
+
+  .account-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 7px;
+  }
+}

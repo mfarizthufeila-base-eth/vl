@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10141c" />
+    <title>Base Wallet</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Base Wallet home">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span>Base Wallet</span>
+        </a>
+        <span class="network-pill"><span class="network-dot"></span> Base</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR ACCOUNTS, AT A GLANCE</p>
+        <h1 id="page-title">Your wallet,<br /><span>all in one place.</span></h1>
+        <p class="intro">
+          Connect your wallet to view the accounts it shares with this app and their
+          Base ETH balances.
+        </p>
+        <button id="connect-button" class="primary-button" type="button">
+          Connect wallet
+        </button>
+        <button id="switch-button" class="secondary-button" type="button" hidden>
+          Switch to Base
+        </button>
+        <p id="status" class="status" role="status" aria-live="polite">
+          Your wallet stays in control. This app only reads account addresses and balances.
+        </p>
+      </section>
+
+      <section class="accounts-section" aria-labelledby="accounts-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WALLET</p>
+            <h2 id="accounts-title">Accounts</h2>
+          </div>
+          <span id="account-count" class="account-count">0 connected</span>
+        </div>
+        <div id="account-list" class="account-list">
+          <div class="empty-state">
+            <span class="empty-icon" aria-hidden="true">↗</span>
+            <p>Connect your wallet to see your accounts here.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Read-only · No transactions or signatures</span>
+        <span>Balances shown on Base</span>
+      </footer>
+    </main>
+  </body>
+</html>
